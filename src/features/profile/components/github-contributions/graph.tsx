@@ -29,6 +29,26 @@ export function GitHubContributionGraph({
   const { activities } = use(activity);
   const [isMobile, setIsMobile] = useState(false);
 
+  const activitiesByDate = new Map(
+    activities.map((activity) => [activity.date, activity])
+  );
+  const startDate = dayjs().subtract(1, "year").startOf("day");
+  const endDate = dayjs().startOf("day");
+  const calendarActivities = Array.from(
+    { length: endDate.diff(startDate, "day") + 1 },
+    (_, index) => {
+      const date = startDate.add(index, "day").format("YYYY-MM-DD");
+
+      return (
+        activitiesByDate.get(date) ?? {
+          date,
+          count: 0,
+          level: 0,
+        }
+      );
+    }
+  );
+
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
     check();
@@ -36,13 +56,13 @@ export function GitHubContributionGraph({
     return () => window.removeEventListener("resize", check);
   }, []);
 
-  // En móvil mostrar solo los últimos 6 meses
+  // En móvil mostrar solo los últimos 7 meses
   const cutoff = isMobile
     ? dayjs().subtract(7, "month").format("YYYY-MM-DD")
     : null;
   const visibleActivities = cutoff
-    ? activities.filter((a) => a.date >= cutoff)
-    : activities;
+    ? calendarActivities.filter((activity) => activity.date >= cutoff)
+    : calendarActivities;
 
   return (
     <ContributionGraph

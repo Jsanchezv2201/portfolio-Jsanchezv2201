@@ -197,6 +197,18 @@ export const TECH_STACK: TechStack[] = [
     categories: ["OS", "Linux"],
   },
   {
+    key: "linux",
+    title: "Linux",
+    href: "https://www.kernel.org/",
+    categories: ["OS", "Systems"],
+  },
+  {
+    key: "docker",
+    title: "Docker",
+    href: "https://www.docker.com/",
+    categories: ["Tools", "Containers", "DevOps"],
+  },
+  {
     key: "wireshark",
     title: "Wireshark",
     href: "https://www.wireshark.org/",

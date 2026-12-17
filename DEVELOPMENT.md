@@ -27,13 +27,17 @@ pnpm i
 
 ### 3. Configure Environment Variables
 
-Create a `.env.local` file based on `.env.example`:
+Create a `.env.local` file in the project root:
 
 ```bash
-cp .env.example .env.local
+touch .env.local
 ```
 
-Then, update the necessary environment variables inside `.env.local`.
+Set `GITHUB_TOKEN` in `.env.local` to a GitHub personal access token so the
+activity graph can load contributions through the GitHub GraphQL API. Never
+commit this token. Configure the same variable in your deployment environment.
+
+Then, update any other necessary environment variables inside `.env.local`.
 
 For the presence panel on the homepage, you can optionally configure these endpoints:
 

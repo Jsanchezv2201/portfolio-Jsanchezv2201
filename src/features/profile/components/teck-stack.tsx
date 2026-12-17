@@ -72,7 +72,12 @@ export function TeckStack() {
                   >
                     <span className="flex h-8 w-8 items-center justify-center">
                       {typeof icon === "function" ? (
-                        icon({ className: "w-full h-full relative z-10" })
+                        icon({
+                          className: cn(
+                            "relative z-10 h-full w-full",
+                            tech.key === "linux" && "scale-125"
+                          ),
+                        })
                       ) : (
                         <Image
                           src={`/icons/tech/${tech.key}.svg`}
