@@ -8,7 +8,7 @@ export const USER: User = {
   // Pronouns removed as requested
 
   // Short bio for metadata and header
-  bio: "Last-year Telematic Engineering student, finishing my degree this year and focused on networking, systems, and AI.",
+  bio: "Final-year Telematic Engineering student, expected to graduate in 2027, focused on networking, systems, and AI.",
 
   // Dynamic typewriter effect sentences
   flipSentences: [
@@ -45,7 +45,7 @@ export const USER: User = {
 
   // Expanded "About Me" section (Markdown supported)
   about: `
-I am a **last-year Telematic Engineering student** at **Universidad Rey Juan Carlos** in Madrid.
+I am a **final-year Telematic Engineering student**, expected to graduate in **2027**, at **Universidad Rey Juan Carlos** in Madrid.
 
 I also want to carry forward a family tradition of engineering through work at the intersection of **networking, low-level software, and AI**.
 

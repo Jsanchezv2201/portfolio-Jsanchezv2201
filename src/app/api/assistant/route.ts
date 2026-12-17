@@ -26,6 +26,7 @@ EDUCACIÓN Y FORMACIÓN DESTACADA
 - Diseño de topologías TCP/IP, BGP y OSPF, criptografía, protocolos seguros y análisis de vulnerabilidades.
 
 PROYECTOS
+- TFG en curso: Programación de Sistemas Distribuidos con Verificación Mediante Pruebas de Simulación Determinista en Rust, usando madsim y turmoil para estudiar concurrencia, tiempo virtual, comunicaciones de red y fallos.
 - Portfolio web full-stack con Next.js, TypeScript, Tailwind CSS, React y shadcn/ui.
 - ChatIA: aplicación de chat con LLM desarrollada con Python, Django, HTMX y Nvidia Build API.
 - Sistema de chat distribuido TCP en Rust, con arquitectura cliente-servidor, sockets TCP y concurrencia.
@@ -69,7 +70,7 @@ function getReply(message: string, language: "es" | "en") {
       normalizedMessage.includes("project") ||
       normalizedMessage.includes("summar")
     ) {
-      return "His projects focus on systems programming with Rust and C++, TCP/IP networking, computer vision, and robotics. They show experience with concurrency, distributed architectures, machine learning, and practical software development.";
+      return "His current bachelor's thesis explores deterministic simulation testing to verify distributed systems in Rust, using tools such as madsim and turmoil. His other projects cover systems programming, TCP/IP networking, computer vision, and robotics.";
     }
     if (
       normalizedMessage.includes("availab") ||
@@ -83,7 +84,7 @@ function getReply(message: string, language: "es" | "en") {
     ) {
       return "He has worked with TCP/IP, UDP, BGP, OSPF, HTTP/HTTPS, VLANs, OpenVPN, Wireshark, sockets, concurrency, and distributed systems. His strongest interests are telecommunications infrastructure and robust low-level software.";
     }
-    return "Juan is a final-year Telematics Engineering student at Universidad Rey Juan Carlos in Madrid. He is looking for internships related to telecommunications, networks, systems, AI, and software engineering.";
+    return "Juan is a final-year Telematics Engineering student at Universidad Rey Juan Carlos in Madrid, expected to graduate in 2027. He is looking for internships related to telecommunications, networks, systems, AI, and software engineering.";
   }
 
   if (
@@ -107,7 +108,7 @@ function getReply(message: string, language: "es" | "en") {
     normalizedMessage.includes("resume") ||
     normalizedMessage.includes("resumen")
   ) {
-    return "Sus proyectos se concentran en programación de sistemas con Rust y C++, redes TCP/IP, visión por computador y robótica con ROS 2. También mantiene una línea de trabajo orientada a rendimiento, seguridad de memoria y aprendizaje práctico.";
+    return "Su TFG en curso explora pruebas de simulación determinista para verificar sistemas distribuidos en Rust, usando herramientas como madsim y turmoil. Sus otros proyectos abarcan programación de sistemas, redes TCP/IP, visión por computador y robótica.";
   }
 
   if (
@@ -124,7 +125,7 @@ function getReply(message: string, language: "es" | "en") {
     normalizedMessage.includes("formación") ||
     normalizedMessage.includes("formacion")
   ) {
-    return "Estudia Ingeniería Telemática en la Universidad Rey Juan Carlos y está terminando el grado este año. Sus áreas de interés son redes, programación de bajo nivel, IA y robótica.";
+    return "Estudia Ingeniería Telemática en la Universidad Rey Juan Carlos y prevé graduarse en 2027. Sus áreas de interés son redes, programación de bajo nivel, IA y robótica.";
   }
 
   return `${PROFILE_CONTEXT} Puedes preguntarme por sus proyectos, formación, tecnologías o disponibilidad para prácticas.`;

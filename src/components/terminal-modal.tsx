@@ -37,6 +37,7 @@ Ubicación: Madrid, España
 
 [EDUCACIÓN]
 * Grado en Ingeniería Telemática — Universidad Rey Juan Carlos (2021 - 2027)
+* Graduación prevista: 2027
 
 [COMPETENCIAS TÉCNICAS]
 * Rust, C++, C, Go, Python, Bash/Shell Scripting
@@ -46,7 +47,7 @@ Ubicación: Madrid, España
 * TensorFlow, Keras, CNNs y APIs de LLMs
 
 [PROYECTOS DESTACADOS]
-1. TFG: Simulación Determinista de Sistemas Distribuidos en Rust (madsim & turmoil)
+1. TFG: Programación de Sistemas Distribuidos con Verificación Mediante Pruebas de Simulación Determinista (Rust, madsim, turmoil)
 2. Concurrent TCP Group Chat (Rust, sockets raw, multithreading)
 3. ChatIA Web (Django, HTMX, integración de LLMs)
 4. Dog Breed Classification (TensorFlow/Keras, CNNs)
